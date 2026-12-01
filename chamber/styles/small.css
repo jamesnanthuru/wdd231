@@ -259,7 +259,7 @@ footer {
 .footer-contact p { 
     font-size: 0.9rem; 
     margin: 0.2rem 0; 
-    color: #ccc;
+    color: var(--white);
 }
 
 .social-links {
@@ -282,10 +282,8 @@ footer {
 .footer-dev p { 
     font-size: 0.85rem; 
     margin: 0.3rem 0; 
-    color: #aaa;
+    color: var(--white);
 }
-
-/* --- Home Page Specific Styles --- */
 
 .hero {
     position: relative;
@@ -309,7 +307,7 @@ footer {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(26, 26, 26, 0.6); /* Dark overlay for text readability */
+    background: rgba(26, 26, 26, 0.6);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -439,8 +437,6 @@ footer {
     margin: 0.5rem 0;
 }
 
-/* --- Join Page Styles --- */
-
 .join-layout {
     display: flex;
     flex-direction: column;
@@ -530,7 +526,6 @@ footer {
     color: var(--white);
 }
 
-/* Membership Cards & Animation */
 .membership-cards-section {
     display: flex;
     flex-direction: column;
@@ -582,7 +577,6 @@ footer {
 .silver-card { border-top-color: #a9a9a9; }
 .gold-card { border-top-color: #d4af37; }
 
-/* Modals */
 .membership-modal {
     border: none;
     border-radius: var(--border-radius);
@@ -621,7 +615,6 @@ footer {
     font-weight: bold;
 }
 
-/* Thank You Page */
 .thankyou-card {
     background: var(--white);
     padding: 2rem;
@@ -656,4 +649,91 @@ footer {
 #submission-details li:last-child {
     border-bottom: none;
     margin-bottom: 0;
+}
+
+.visit-banner {
+    background-color: var(--turquoise-light);
+    color: var(--dark-grey);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    border: 2px solid var(--turquoise);
+}
+
+#discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.discover-card {
+    background-color: var(--white);
+    border: 1px solid var(--turquoise-dark);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.discover-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--dark-grey);
+    margin-bottom: 0.5rem;
+}
+
+.discover-card figure {
+    margin: 0 0 1rem 0;
+}
+
+.discover-card img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+}
+
+.discover-card address {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.discover-card p {
+    font-size: 0.95rem;
+    color: var(--grey-medium);
+    margin-bottom: 1rem;
+}
+
+.learn-more-btn {
+    background-color: var(--dark-grey);
+    color: var(--white);
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.learn-more-btn:hover {
+    background-color: var(--turquoise);
+    color: var(--dark-grey);
 }
