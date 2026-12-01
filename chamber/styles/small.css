@@ -251,7 +251,7 @@ footer {
 }
 
 .footer-contact { margin-bottom: 1.5rem; }
-.footer-contact h3 { 
+.footer-contact h2 { 
     font-family: var(--font-heading); 
     margin-bottom: 0.5rem; 
     font-size: 1.2rem;
