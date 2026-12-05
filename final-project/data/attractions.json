@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1, "name": "Mount Mulanje", "region": "Southern Region",
+    "description": "The highest mountain in Central Africa, offering spectacular hiking trails and breathtaking views.",
+    "entryFee": 15000, "transportCost": 50000, "lodgingCost": 60000, "foodCost": 25000, "guideTip": 15000,
+    "activities": "Hiking, Camping, Rock Climbing", "image": "images/mulanje.webp"
+  },
+  {
+    "id": 2, "name": "Lake Malawi (Cape Maclear)", "region": "Southern Region",
+    "description": "A pristine freshwater lake with crystal clear waters, perfect for snorkeling and relaxing on the beach.",
+    "entryFee": 5000, "transportCost": 45000, "lodgingCost": 80000, "foodCost": 35000, "guideTip": 10000,
+    "activities": "Snorkeling, Kayaking, Relaxing", "image": "images/cape-maclear.webp"
+  },
+  {
+    "id": 3, "name": "Liwonde National Park", "region": "Southern Region",
+    "description": "Malawi's premier safari destination, home to elephants, lions, and a massive population of hippos.",
+    "entryFee": 25000, "transportCost": 60000, "lodgingCost": 120000, "foodCost": 40000, "guideTip": 20000,
+    "activities": "Safari, Bird Watching, Boat Safari", "image": "images/liwonde.webp"
+  },
+  {
+    "id": 4, "name": "Zomba Plateau", "region": "Southern Region",
+    "description": "A lush, forested plateau offering sweeping views, waterfalls, and scenic drives.",
+    "entryFee": 10000, "transportCost": 35000, "lodgingCost": 55000, "foodCost": 25000, "guideTip": 10000,
+    "activities": "Hiking, Horse Riding, Trout Fishing", "image": "images/zomba.webp"
+  },
+  {
+    "id": 5, "name": "Nyika National Park", "region": "Northern Region",
+    "description": "Malawi's largest national park, featuring rolling grasslands and unique flora and fauna.",
+    "entryFee": 20000, "transportCost": 85000, "lodgingCost": 90000, "foodCost": 35000, "guideTip": 15000,
+    "activities": "Game Drives, Mountain Biking, Hiking", "image": "images/nyika.webp"
+  },
+  {
+    "id": 6, "name": "Majete Wildlife Reserve", "region": "Southern Region",
+    "description": "A conservation success story, now home to the Big Five (lion, leopard, elephant, rhino, buffalo).",
+    "entryFee": 22000, "transportCost": 55000, "lodgingCost": 100000, "foodCost": 35000, "guideTip": 20000,
+    "activities": "Safari, Camping, Nature Walks", "image": "images/majete.webp"
+  },
+  {
+    "id": 7, "name": "Chongoni Rock Art", "region": "Central Region",
+    "description": "A UNESCO World Heritage site featuring ancient rock paintings dating back thousands of years.",
+    "entryFee": 8000, "transportCost": 40000, "lodgingCost": 45000, "foodCost": 20000, "guideTip": 8000,
+    "activities": "Cultural Tours, Hiking, Photography", "image": "images/chongoni.webp"
+  },
+  {
+    "id": 8, "name": "Dedza Pottery", "region": "Central Region",
+    "description": "Famous for its handmade ceramics, this lodge offers a great restaurant and beautiful views of the rift valley.",
+    "entryFee": 0, "transportCost": 30000, "lodgingCost": 50000, "foodCost": 25000, "guideTip": 5000,
+    "activities": "Shopping, Pottery Making, Dining", "image": "images/dedza.webp"
+  },
+  {
+    "id": 9, "name": "Nkhotakota Wildlife Reserve", "region": "Central Region",
+    "description": "One of Malawi's oldest reserves, known for its rugged terrain and large elephant population.",
+    "entryFee": 18000, "transportCost": 65000, "lodgingCost": 85000, "foodCost": 30000, "guideTip": 15000,
+    "activities": "Hiking, Canoeing, Safari", "image": "images/nkhotakota.webp"
+  },
+  {
+    "id": 10, "name": "Lake Chilwa", "region": "Southern Region",
+    "description": "A shallow lake famous for its incredible birdlife and fishing communities.",
+    "entryFee": 5000, "transportCost": 40000, "lodgingCost": 45000, "foodCost": 20000, "guideTip": 8000,
+    "activities": "Bird Watching, Boat Trips, Cultural Tours", "image": "images/chilwa.webp"
+  },
+  {
+    "id": 11, "name": "Kasungu National Park", "region": "Central Region",
+    "description": "A large park with a diverse landscape and a growing population of elephants.",
+    "entryFee": 15000, "transportCost": 60000, "lodgingCost": 70000, "foodCost": 25000, "guideTip": 12000,
+    "activities": "Game Drives, Camping, Nature Walks", "image": "images/kasungu.webp"
+  },
+  {
+    "id": 12, "name": "Vwaza Marsh Wildlife Reserve", "region": "Northern Region",
+    "description": "A remote and wild reserve known for its large herds of elephants and buffalo.",
+    "entryFee": 12000, "transportCost": 75000, "lodgingCost": 65000, "foodCost": 25000, "guideTip": 15000,
+    "activities": "Safari, Walking Safaris, Birding", "image": "images/vwaza.webp"
+  },
+  {
+    "id": 13, "name": "Ntchisi Forest Reserve", "region": "Central Region",
+    "description": "One of the last remaining patches of indigenous rainforest in Malawi.",
+    "entryFee": 7000, "transportCost": 45000, "lodgingCost": 55000, "foodCost": 22000, "guideTip": 10000,
+    "activities": "Hiking, Bird Watching, Eco-Tourism", "image": "images/ntchisi.webp"
+  },
+  {
+    "id": 14, "name": "Mua Mission", "region": "Central Region",
+    "description": "A Catholic mission famous for its cultural museum showcasing the history of Malawi's ethnic groups.",
+    "entryFee": 6000, "transportCost": 35000, "lodgingCost": 40000, "foodCost": 20000, "guideTip": 8000,
+    "activities": "Cultural Tours, Museum Visit, Shopping", "image": "images/mua.webp"
+  },
+  {
+    "id": 15, "name": "Mount Nkhoma", "region": "Central Region",
+    "description": "A scenic mountain with a challenging trail leading to a historic mission at the top.",
+    "entryFee": 5000, "transportCost": 30000, "lodgingCost": 35000, "foodCost": 18000, "guideTip": 8000,
+    "activities": "Hiking, Photography, Camping", "image": "images/nkhoma.webp"
+  }
+]
