@@ -29,3 +29,12 @@ if (visitMessage) {
     }
     localStorage.setItem('malawi_visit', now);
 }
+
+const mobileSimSelect = document.getElementById('mobile-sim-select');
+if (mobileSimSelect) {
+    mobileSimSelect.addEventListener('change', (e) => {
+        if (e.target.value) {
+            window.location.href = e.target.value;
+        }
+    });
+}

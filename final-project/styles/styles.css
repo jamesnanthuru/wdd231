@@ -610,3 +610,7 @@ footer {
         font-size: 3rem;
     }
 }
+
+.modal-close-btn {
+    margin-top: 1rem;
+}

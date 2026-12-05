@@ -6,16 +6,21 @@
     <meta name="author" content="James Nanthuru">
     <meta name="description" content="Discover the warm heart of Africa. Explore the best tourist attractions, plan trips, and simulate budgets for your Malawi adventure.">
     <title>Home | Discover Malawi</title>
+    <meta property="og:title" content="Home | Discover Malawi">
+    <meta property="og:description" content="Discover the warm heart of Africa. Explore the best tourist attractions, plan trips, and simulate budgets for your Malawi adventure.">
+    <meta property="og:image" content="https://jamesnanthuru.github.io/wdd231/final-project/images/hero.webp">
+    <meta property="og:url" content="https://jamesnanthuru.github.io/wdd231/final-project/index.html">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="styles/normalize.css">
-    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles.min.css">
     <script src="scripts/main.js" defer></script>
     <script src="scripts/attractions.js" type="module"></script>
     <script src="scripts/simulator.js" type="module"></script>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 </head>
 <body>
 
@@ -53,7 +58,7 @@
 
         <div class="mobile-simulator">
             <label for="mobile-sim-select">Simulate Trip Cost</label>
-            <select id="mobile-sim-select" onchange="if(this.value) window.location.href=this.value;">
+            <select id="mobile-sim-select">
                 <option value="">Select an option...</option>
                 <option value="simulator.html">Go to Trip Calculator</option>
             </select>
@@ -63,39 +68,39 @@
             <section class="popular-attractions">
                 <h2>Popular Attractions</h2>
                 <div id="home-attractions-grid" class="grid-container">
-                    <!-- JS will load 6 popular attractions here -->
                 </div>
                 <div class="view-all-container">
                     <a href="attractions.html" class="btn">View All Attractions</a>
                 </div>
             </section>
 
-                        <aside class="trip-calculator-widget">
+            <aside class="trip-calculator-widget">
                 <h2>Trip Cost Calculator</h2>
                 <form id="home-sim-form">
-                    <!-- a drop down shall appear here -->
-                    <label>Destination
-                        <select id="home-attraction-select" required>
-                            <option value="">Loading...</option>
-                        </select>
-                    </label>
-                    <label>Number of People
-                        <input type="number" id="home-num-people" min="1" value="1" required>
-                    </label>
-                    <label>Days
-                        <input type="number" id="home-num-days" min="1" value="1" required>
-                    </label>
+                    
+                    <label for="home-attraction-select">Destination</label>
+                    <select id="home-attraction-select" required>
+                        <option value="">Loading...</option>
+                    </select>
+                    
+                    <label for="home-num-people">Number of People</label>
+                    <input type="number" id="home-num-people" min="1" value="1" required>
+                    
+                    <label for="home-num-days">Days</label>
+                    <input type="number" id="home-num-days" min="1" value="1" required>
+                    
                     <button type="submit" class="btn">Calculate Cost</button>
                 </form>
                 <div id="home-result-display"></div>
             </aside>
         </div>
+        
         <dialog id="attraction-modal">
             <h2 id="modal-title"></h2>
             <p id="modal-desc"></p>
             <p><strong>Region:</strong> <span id="modal-region"></span></p>
             <p><strong>Activities:</strong> <span id="modal-activities"></span></p>
-            <button id="close-modal" class="btn" style="margin-top: 1rem;">Close Details</button>
+            <button id="close-modal" class="btn modal-close-btn">Close Details</button>
         </dialog>
     </main>
 
@@ -116,7 +121,7 @@
             </div>
             <div class="footer-social">
                 <h3>Social / Attributions</h3>
-                                <div class="social-icons">
+                <div class="social-icons">
                     <a href="#" aria-label="Facebook">
                         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
                     </a>
