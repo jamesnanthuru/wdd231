@@ -7,18 +7,14 @@
     <meta name="description" content="Directory of local businesses in the Blantyre Chamber of Commerce.">
     <title>Directory | Blantyre Chamber of Commerce</title>
     
-    <!-- Favicon links the SVG image that I used as logo, but smaller -->
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 
-    <!-- Facebook Open Graph Meta Tags -->
     <meta property="og:title" content="Directory | Blantyre Chamber of Commerce">
     <meta property="og:description" content="Browse our directory of local businesses and organizations in Blantyre, Malawi.">
-    <meta property="og:image" content="https://jamesnanthuru.github.io/wdd231/chamber/images/hero.jpg">
+    <meta property="og:image" content="https://jamesnanthuru.github.io/wdd231/chamber/images/hero.webp">
     <meta property="og:url" content="https://jamesnanthuru.github.io/wdd231/chamber/directory.html">
     <meta property="og:type" content="website">
 
-    <!-- Google Fonts, CSS and JS links -->
-       <!-- Google Fonts, CSS and JS links -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
@@ -32,7 +28,7 @@
     <header>
         <div class="header-inner">
             <div class="brand">
-                <img src="images/logo.svg" alt="Blantyre Chamber Logo" class="site-logo" width="48" height="48" />
+                <img src="images/logo.svg" alt="Blantyre Chamber Logo" class="site-logo" width="48" height="48">
                 <span class="site-name">Blantyre Chamber</span>
             </div>
             <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
@@ -55,23 +51,21 @@
     <div class="main-container">
         <main>
             <h1>Directory</h1>
+            <div id="visit-message" class="visit-banner"></div>
             
-            <!-- Toggle Buttons -->
             <div class="view-controls">
                 <button id="gridBtn" class="filter-btn active">Grid View</button>
                 <button id="listBtn" class="filter-btn">List View</button>
             </div>
 
-            <!-- Directory Container -->
             <div id="directoryContainer" class="grid-view">
-                <!-- JS is to insert cards automatically -->
             </div>
         </main>
     </div>
 
     <footer>
         <div class="footer-contact">
-            <h3>Blantyre Chamber of Commerce</h3>
+            <h2>Blantyre Chamber of Commerce</h2>
             <p>P.O. Box 001<br>Blantyre, Malawi</p>
             <p>jnanthuru@blantyrecommerce.com<br>0888000111</p>
         </div>

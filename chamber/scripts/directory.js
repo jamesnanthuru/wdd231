@@ -3,6 +3,7 @@ const gridBtn = document.getElementById('gridBtn');
 const listBtn = document.getElementById('listBtn');
 const hamburgerBtn = document.getElementById('hamburgerBtn');
 const primaryNav = document.getElementById('primaryNav');
+const visitMessage = document.getElementById('visit-message');
 
 const msToDays = 84600000;
 const today = Date.now();
@@ -11,13 +12,13 @@ const lastVisit = Number(window.localStorage.getItem("lastVisit-ls")) || 0;
 if (lastVisit !== 0) {
     const daysBetween = (today - lastVisit) / msToDays;
     if (daysBetween < 1) {
-        alert("Back so soon! Awesome!");
+        visitMessage.textContent = "Back so soon! Awesome!";
     } else {
         const days = Math.round(daysBetween);
-        alert(`You last visited ${days} day${days > 1 ? 's' : ''} ago.`);
+        visitMessage.textContent = `You last visited ${days} day${days > 1 ? 's' : ''} ago.`;
     }
 } else {
-    alert("Welcome to Blantyre Commerce Chambers! Let us know if you have any questions.");
+    visitMessage.textContent = "Welcome to Blantyre Commerce Chambers! Let us know if you have any questions.";
 }
 localStorage.setItem("lastVisit-ls", today);
 
